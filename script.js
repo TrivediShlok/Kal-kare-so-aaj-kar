@@ -21,7 +21,7 @@ let completedTaskCount = Object.values(allgoals).filter((task) => {
 
 let totalTaskCount = Object.values(allgoals).length;
 
-progOuter.style.width = `${(completedTaskCount / totalTaskCount) * 100}%`;
+progOuter.style.width = ` ${totalTaskCount === 0 ? 0 : (completedTaskCount / totalTaskCount) * 100}%`;
 progOuter.firstElementChild.innerHTML = `${completedTaskCount}/${totalTaskCount} completed`;
 
 motiveQuote.innerHTML = allQuotes[completedTaskCount];
