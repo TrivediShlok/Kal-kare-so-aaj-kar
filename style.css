@@ -151,20 +151,3 @@ input::placeholder{
 .completed .tick-img{
     display: block;
 }
-
-/* .input-checked{
-    color: #49a300;
-    text-decoration: line-through;
-}
-
-.checked-btn{
-    background-color: #49a300;
-}
-
-.checked-btn .tick-img{
-    display: block;
-}
-
-.is-error{
-    opacity: 100;
-} */
